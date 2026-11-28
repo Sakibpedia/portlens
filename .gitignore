@@ -1,4 +1,4 @@
-portlens
+/portlens
 *.exe
 *.out
 coverage.txt
